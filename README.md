@@ -8,22 +8,20 @@ Zhejiang University (ZJU), Hangzhou, China · Email: `zhangkeyao@zju.edu.cn`
 ## Featured Research
 
 ### **INT4 Is All You Need: A Unified Theory of Computing**
+- **Code & Benchmarks (Open Source):** https://github.com/z2512690268/allint4_kit
+- **Interactive Live Demo:** https://z2512690268.github.io/allint4-live-demo/
 - **Paper (arXiv):** https://arxiv.org/abs/2612.34098
 - **Archival Companion Monograph (Zenodo):** https://doi.org/10.5281/zenodo.25429718
 
-> **Code Release Status (Updated Dec 23, 2026):**  
-> The companion code repository (`allint4_kit`) and interactive demo are **temporarily set to private** while we complete expanded full-dataset benchmark evaluations (full 14,042-question MMLU, full GSM8K, and 125B end-to-end verification) and complete institutional open-source release approval.  
-> The full paper remains publicly available on arXiv, and the complete reproduction toolkit, Verilog RTL modules, kernels, and benchmark archives will be publicly released right here upon approval.
->
-> **开源进度公告（2026-12-23）：**  
-> 论文配套代码仓库 `allint4_kit` 与在线交互演示目前处于**暂时私有状态**，正在补充全量下游基准评测（14,042 题全集 MMLU、全集 GSM8K 及 125B 端到端验证）并完成机构开源合规审批；审批与补充评测完成后将第一时间恢复公开。论文正文持续保留在 [arXiv:2612.34098](https://arxiv.org/abs/2612.34098)，欢迎交流与指正！
+> **Latest Release (Dec 23, 2026 — Full Open-Source Approved):**  
+> `allint4_kit` and the live interactive demo are **fully open-sourced**, now including our complete **6-model × 14,042-question full MMLU** intelligence-retention & continuous mixed-slice (`T1→T2`) blind test (**674,016 evaluations**, 6/6 models $R^2_{\log} = 0.9971\text{--}0.9997$) and **full 1,319-question GSM8K** paired generative benchmarks under `data/archive/14_mmlu_14042_intelligence_lossless/` and `data/archive/15_mmlu_bstar_pareto_and_gsm8k/`.
 
 ---
 
 ## Research Interests
 - **Pure-Integer & Radix-16 Bit-Plane Arithmetic:** Composable low-bit representations, exact integer accumulation (`Q32 int64`), and zero-drift deterministic LLM inference across TP / batch configurations.
-- **Zero-Float Training & High-Concurrency LLM Systems:** Sub-byte / E8M0 optimizer state compression, long-context memory scaling, and hardware-aware fused kernels.
-- **Cross-Domain Bit-Plane Systems:** Hardware-software co-design (RTL / DMA), bit-plane vector search, progressive 3DGS, and deterministic scientific computing.
+- **Numerical Loss vs. Intelligence Loss:** First-principles margin-density flip laws, critical precision phase boundaries $b^*(M, \epsilon)$, and strict decoupling of representation error vs. floating-point computation drift.
+- **Zero-Float Training & Cross-Domain Bit-Plane Systems:** Sub-byte / `OrthFisherE8M0` optimizer compression, Verilog RTL / DMA co-design, and deterministic post-IEEE-754 scientific computing.
 
 ---
 
